@@ -1,0 +1,10 @@
+[package]
+name = "irust"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "irust"
+path = "src/main.rs"
+
+[dev-dependencies]
